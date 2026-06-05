@@ -1,0 +1,3 @@
+# Raw EDGAR JSON files — cached after first download, never deleted
+# Each file is named: cik_{cik}.json
+# Plus: company_tickers.json (the index)

@@ -1,0 +1,23 @@
+# Core dependencies
+# NOTE: Pinned versions below are the ARCHITECTURE.md reference versions
+# (designed for Python 3.11). If running Python 3.13+, use `pip install -r requirements.txt`
+# without version pins for pip to resolve compatible versions automatically.
+
+splink>=3.9.15
+duckdb>=0.10.3
+rapidfuzz>=3.9.3
+datasketch>=1.6.5
+sentence-transformers>=2.7.0
+pandas>=2.2.2
+pyarrow>=15.0.2
+fastapi>=0.111.0
+uvicorn>=0.30.1
+requests>=2.32.3
+lxml>=5.2.2
+tqdm>=4.66.4
+pytest>=8.2.2
+httpx>=0.27.0
+pydantic>=2.0.0
+
+# Optional — for GPU acceleration
+# torch>=2.3.1  # CPU-only by default; uncomment for GPU

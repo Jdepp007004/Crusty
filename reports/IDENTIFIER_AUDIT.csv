@@ -1,0 +1,88 @@
+company_name,identifier_type,identifier,resolved_entity,expected_entity,status
+Apple Inc.,CIK,320193,Apple Inc.,Apple Inc.,VALID
+Apple Inc.,LEI,2594003MKWDXIUD5Y774,NOT IN DB,Apple Inc.,NOT_IN_SUBSET
+Apple Inc.,QID,Q312,Apple Inc.,Apple Inc.,VALID
+Microsoft Corporation,CIK,789019,MICROSOFT CORP,Microsoft Corporation,VALID
+Microsoft Corporation,LEI,INR2EJN1ERAN0W5ZP974,MICROSOFT CORPORATION,Microsoft Corporation,VALID
+Microsoft Corporation,QID,Q1780518,Aslak Brekke,Microsoft Corporation,INVALID
+Alphabet Inc. (Google),CIK,1652044,Alphabet Inc.,Alphabet Inc. (Google),INVALID
+Alphabet Inc. (Google),LEI,5493006MHB84DD0ZWV18,ALPHABET INC.,Alphabet Inc. (Google),INVALID
+Alphabet Inc. (Google),QID,Q90592,Iveland Municipality,Alphabet Inc. (Google),INVALID
+IBM,CIK,51143,INTERNATIONAL BUSINESS MACHINES CORP,IBM,INVALID
+IBM,LEI,VGRQXHF3J8VDLUA7XE92,INTERNATIONAL BUSINESS MACHINES CORPORATION,IBM,INVALID
+IBM,QID,Q37156,IBM,IBM,VALID
+Intel Corporation,CIK,101830,NOT IN DB,Intel Corporation,NOT_IN_SUBSET
+Intel Corporation,LEI,7LTWFZYICNSX8D621K86,DEUTSCHE BANK AKTIENGESELLSCHAFT,Intel Corporation,INVALID
+Intel Corporation,QID,Q1281554,NOT IN DB,Intel Corporation,NOT_IN_SUBSET
+Johnson & Johnson,CIK,200406,JOHNSON & JOHNSON,Johnson & Johnson,VALID
+Johnson & Johnson,LEI,R0MUWSFPU8MPRO8K5P83,BNP PARIBAS,Johnson & Johnson,INVALID
+Johnson & Johnson,QID,Q1569603,Papyrus Oxyrhynchus L 3525,Johnson & Johnson,INVALID
+Exxon Mobil,CIK,34088,EXXON MOBIL CORP,Exxon Mobil,VALID
+Exxon Mobil,LEI,KB1H1DSPRFMYMCUFXT09,"Wells Fargo Bank, National Association",Exxon Mobil,INVALID
+Exxon Mobil,QID,Q10987,honey,Exxon Mobil,INVALID
+General Electric,CIK,40987,GENUINE PARTS CO,General Electric,INVALID
+General Electric,LEI,K6Q0W1PS1L1O4IQL9C32,J.P. MORGAN SECURITIES PLC,General Electric,INVALID
+General Electric,QID,Q170301,Mühlberg/Elbe,General Electric,INVALID
+Walmart,CIK,732712,VERIZON COMMUNICATIONS INC,Walmart,INVALID
+Walmart,LEI,5493001KJTIIGC8Y1R12,Bloomberg Finance L.P.,Walmart,INVALID
+Walmart,QID,Q3220184,NOT IN DB,Walmart,NOT_IN_SUBSET
+Boeing,CIK,18230,CATERPILLAR INC,Boeing,INVALID
+Boeing,LEI,7H6GLXDRUGQFU57RNE97,"JPMorgan Chase Bank, National Association",Boeing,INVALID
+Boeing,QID,Q380101,S-210,Boeing,INVALID
+Caterpillar,CIK,21344,COCA COLA CO,Caterpillar,INVALID
+Caterpillar,LEI,4PQUHN3JPFGFNF3BB653,MORGAN STANLEY & CO. INTERNATIONAL PLC,Caterpillar,INVALID
+Caterpillar,QID,Q483551,NOT IN DB,Caterpillar,NOT_IN_SUBSET
+Amazon,CIK,858877,"CISCO SYSTEMS, INC.",Amazon,INVALID
+Amazon,LEI,ES7IP3U3RHIGC71XBU11,Royal Bank of Canada,Amazon,INVALID
+Amazon,QID,Q380340,Organization of the Black Sea Economic Cooperation,Amazon,INVALID
+Meta Platforms (Facebook),CIK,1326380,GameStop Corp.,Meta Platforms (Facebook),INVALID
+Meta Platforms (Facebook),LEI,7ZW8QJWVPR4P1S2PIYD54,NOT IN DB,Meta Platforms (Facebook),NOT_IN_SUBSET
+Meta Platforms (Facebook),QID,Q146165,Nordic Council,Meta Platforms (Facebook),INVALID
+Tesla,CIK,1318605,"Tesla, Inc.",Tesla,VALID
+Tesla,LEI,54930084UKLVMY22DS28,NOT IN DB,Tesla,NOT_IN_SUBSET
+Tesla,QID,Q478214,Tesla,Tesla,VALID
+Airbnb,CIK,1467858,General Motors Co,Airbnb,INVALID
+Airbnb,LEI,2549002KLZF35ZWKAM95,NOT IN DB,Airbnb,NOT_IN_SUBSET
+Airbnb,QID,Q279143,George Joseph Smith,Airbnb,INVALID
+Visa Inc.,CIK,1413159,NOT IN DB,Visa Inc.,NOT_IN_SUBSET
+Visa Inc.,LEI,RGRDCHBS4FMYWSVNWK27,NOT IN DB,Visa Inc.,NOT_IN_SUBSET
+Visa Inc.,QID,Q903644,microtubule organizing center,Visa Inc.,INVALID
+Mastercard,CIK,1099590,MERCADOLIBRE INC,Mastercard,INVALID
+Mastercard,LEI,8I5DZWZKVSZI1NUHU748,JPMORGAN CHASE & CO.,Mastercard,INVALID
+Mastercard,QID,Q44977,Pierre-Emerick Aubameyang,Mastercard,INVALID
+Lockheed Martin,CIK,47987,NOT IN DB,Lockheed Martin,NOT_IN_SUBSET
+Lockheed Martin,LEI,5493005SQEOLW3VGRK29,NOT IN DB,Lockheed Martin,NOT_IN_SUBSET
+Lockheed Martin,QID,Q117788,The High-Lows,Lockheed Martin,INVALID
+Morgan Stanley,CIK,351346,NOT IN DB,Morgan Stanley,NOT_IN_SUBSET
+Morgan Stanley,LEI,ZI8Q6TGPYBBMZH2EHU06,NOT IN DB,Morgan Stanley,NOT_IN_SUBSET
+Morgan Stanley,QID,Q192717,streptomycin,Morgan Stanley,INVALID
+Goldman Sachs,CIK,827054,MICROCHIP TECHNOLOGY INC,Goldman Sachs,INVALID
+Goldman Sachs,LEI,8IBZUGJ7JPLH368JE346,Goldman Sachs Bank Europe SE,Goldman Sachs,VALID
+Goldman Sachs,QID,Q510855,Annette Peacock,Goldman Sachs,INVALID
+JPMorgan Chase,CIK,19617,JPMORGAN CHASE & CO,JPMorgan Chase,VALID
+JPMorgan Chase,LEI,8I5DZWZKVSZI1NUHU748,JPMORGAN CHASE & CO.,JPMorgan Chase,VALID
+JPMorgan Chase,QID,Q192852,political opposition,JPMorgan Chase,INVALID
+Bank of America,CIK,813672,CADENCE DESIGN SYSTEMS INC,Bank of America,INVALID
+Bank of America,LEI,OYVVMHC9EL5PYEIQEF95,NOT IN DB,Bank of America,NOT_IN_SUBSET
+Bank of America,QID,Q131510,mantra,Bank of America,INVALID
+Pfizer,CIK,78814,PITNEY BOWES INC /DE/,Pfizer,INVALID
+Pfizer,LEI,5493001KJTIIGC8Y1R12,Bloomberg Finance L.P.,Pfizer,INVALID
+Pfizer,QID,Q219635,BlackRock,Pfizer,INVALID
+Salesforce,CIK,1418091,NOT IN DB,Salesforce,NOT_IN_SUBSET
+Salesforce,LEI,RGRDCHBS4FMYWSVNWK27,NOT IN DB,Salesforce,NOT_IN_SUBSET
+Salesforce,QID,Q294482,NOT IN DB,Salesforce,NOT_IN_SUBSET
+Oracle,CIK,1108524,"Salesforce, Inc.",Oracle,INVALID
+Oracle,LEI,W22LROWP2IHZNBB6K528,GOLDMAN SACHS INTERNATIONAL,Oracle,INVALID
+Oracle,QID,Q180816,Dow Jones Industrial Average,Oracle,INVALID
+Berkshire Hathaway,CIK,1067983,BERKSHIRE HATHAWAY INC,Berkshire Hathaway,VALID
+Berkshire Hathaway,LEI,3INK7CR43LQI8Q8EM815,NOT IN DB,Berkshire Hathaway,NOT_IN_SUBSET
+Berkshire Hathaway,QID,Q14745,furniture,Berkshire Hathaway,INVALID
+3M,CIK,65011,NOT IN DB,3M,NOT_IN_SUBSET
+3M,LEI,VGRQXHF3J8VDLUA7XE92,INTERNATIONAL BUSINESS MACHINES CORPORATION,3M,INVALID
+3M,QID,Q215750,Julius Caesar,3M,INVALID
+Procter & Gamble,CIK,93410,CHEVRON CORP,Procter & Gamble,INVALID
+Procter & Gamble,LEI,OYVVMHC9EL5PYEIQEF95,NOT IN DB,Procter & Gamble,NOT_IN_SUBSET
+Procter & Gamble,QID,Q131508,enterprise resource planning,Procter & Gamble,INVALID
+Deere & Company,CIK,40570,GEE Group Inc.,Deere & Company,INVALID
+Deere & Company,LEI,K6Q0W1PS1L1O4IQL9C32,J.P. MORGAN SECURITIES PLC,Deere & Company,INVALID
+Deere & Company,QID,Q210232,Piano Trio No. 2,Deere & Company,INVALID

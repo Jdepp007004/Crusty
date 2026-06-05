@@ -1,0 +1,6 @@
+# Normalized parquet files produced by ingestion pipeline
+# Files:
+#   edgar.parquet       — ~13K records
+#   gleif.parquet       — ~2.3M records (or gleif_us.parquet for US-only)
+#   wikidata.parquet    — ~1M+ records
+#   all_records.parquet — combined dataset

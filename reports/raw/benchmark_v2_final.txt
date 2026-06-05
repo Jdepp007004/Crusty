@@ -1,0 +1,31 @@
+
+============================================================
+BENCHMARK RESULTS — Method 1 (Known Public Companies)
+============================================================
+  Total records in system:         99,969
+  GT pairs evaluated:                  34
+  GT pairs in candidates:              29
+  Candidate pairs (blocking):       9,224
+  Reduction ratio:               99.9998%
+------------------------------------------------------------
+  True Positives:                      15
+  False Positives:                  1,197
+  False Negatives:                     19
+------------------------------------------------------------
+  Precision:                       0.0124
+  Recall:                          0.4412
+  F1 Score:                        0.0241
+  Pair Quality:                  0.001626
+============================================================
+
+Baseline: Exact name match (raw)
+  Precision=0.8000  Recall=0.2353  F1=0.3636
+
+Baseline: Exact name match (normalized)
+  Precision=0.6250  Recall=0.5882  F1=0.6061
+
+2026-06-05 18:25:25 [INFO] main: Running benchmark evaluation
+2026-06-05 18:25:25 [INFO] src.db: Opening DuckDB database at C:\Users\dheer\OneDrive\Desktop\projects\crustdata\crustdata-er\data\er.duckdb
+2026-06-05 18:25:25 [INFO] src.db: DuckDB schema initialized
+2026-06-05 18:25:25 [INFO] src.benchmark.metrics: Benchmark: loading cluster assignments
+2026-06-05 18:25:26 [INFO] src.benchmark.metrics: Benchmark: completed in 0.3s

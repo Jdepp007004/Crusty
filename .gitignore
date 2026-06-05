@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+env/
+venv/
+ENV/
+
+# Distribution
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Data — raw downloads are cached but not committed
+# Only commit .gitkeep files to preserve directory structure
+data/raw/edgar/*.json
+data/raw/gleif/*.gz
+data/raw/gleif/*.csv
+data/raw/wikidata/*.json
+
+# Processed parquet files are large — don't commit
+data/processed/*.parquet
+
+# DuckDB database file
+data/er.duckdb
+data/*.duckdb
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+logs_*.txt
+
+# DuckDB WAL
+data/*.wal
+data/*.duckdb.wal
+
+# Sentence transformers model cache
+# (downloaded automatically on first run)
+~/.cache/torch/
+sentence_transformers_cache/
